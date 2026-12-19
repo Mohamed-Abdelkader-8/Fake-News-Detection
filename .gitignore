@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local datasets (large files)
+True.csv
+Fake.csv
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/

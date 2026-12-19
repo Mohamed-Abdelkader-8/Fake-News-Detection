@@ -111,3 +111,19 @@ The script creates/updates the files in `models/` and writes the evaluation metr
 ```bash
 streamlit run app.py
 ```
+## 📸 Application Screenshots
+
+### 1. Model Comparison
+Compare the performance of different Machine Learning and Deep Learning models.
+
+![Model Comparison](screenshots/model-comparison.png)
+
+### 2. Model Evaluation
+Evaluate model performance using Accuracy, Precision, Recall, F1-score, and Confusion Matrix.
+
+![Model Evaluation](screenshots/model-evaluation.png)
+
+### 3. News Prediction
+Test the application by entering news text and getting a prediction of whether the news is Real or Fake.
+
+![News Prediction](screenshots/news-prediction.png)
